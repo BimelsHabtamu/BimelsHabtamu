@@ -1,243 +1,189 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=600&height=35&lines=HELLO%2C+WORLD+%F0%9F%91%8B;WELCOME+TO+MY+ENGINEERING+SPACE;THINK.+BUILD.+IMPROVE." alt="Welcome" />
-
-# BIMELS HABTAMU
-
-### Backend Developer | API Engineer | AI Systems Builder
-
-**I engineer the logic behind meaningful digital experiences.**
-
-<p>
-Building reliable backend systems, designing thoughtful APIs, and exploring the intersection of software engineering and artificial intelligence.
-</p>
-
-<br/>
-
-<a href="https://portfolio-one-livid-96.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-00D9FF?style=for-the-badge&logo=vercel&logoColor=0B1220" />
-</a>
-<a href="https://www.linkedin.com/in/bimels-habtamu-8873073b">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
-</a>
-<a href="mailto:bimelshabtamu152@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT_ME-161B22?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=BimelsHabtamu&style=flat-square&color=00D9FF&label=PROFILE+VISITORS" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" width="100%" />
+<picture>
+  <!-- Mobile: narrower width -->
+  <source media="(max-width: 480px)"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=380&height=60&cursor=true&lines=Hi%2C+I'm+Bimels+Habtamu+%F0%9F%91%8B;Information+Technology+Student+%F0%9F%92%BB;Web+Developer+%F0%9F%9A%80;IDEEZA+Campus+Ambassador+%F0%9F%8C%8D;Learn+today.+Build+tomorrow.+%F0%9F%92%A1;Always+Learning+%F0%9F%93%9A;Let%27s+Build+Together+%F0%9F%9A%80" />
+  <!-- Desktop: full width -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=750&height=70&cursor=true&lines=Hi%2C+I'm+Bimels+Habtamu+%F0%9F%91%8B;Information+Technology+Student+%F0%9F%92%BB;Web+Developer+%F0%9F%9A%80;IDEEZA+Campus+Ambassador+%F0%9F%8C%8D;Learn+today.+Build+tomorrow.+%F0%9F%92%A1;Always+Learning+%F0%9F%93%9A;Let%27s+Build+Together+%F0%9F%9A%80"
+    alt="Typing SVG"
+    width="100%"
+    style="max-width:750px"
+  />
+</picture>
 
 </div>
 
-## 01 / THE DEVELOPER
+---
 
-I'm **Bimels Habtamu**, an Information Technology student and backend-focused developer from Ethiopia.
+<div align="center">
 
-I am interested in the engineering that happens behind applications: how data moves, how APIs communicate, how business logic is structured, and how systems remain secure and maintainable.
+# Bimels Habtamu
 
-I approach development with curiosity, engineering discipline, and a problem-solving mindset.
+Backend Developer · AI Systems · Open Source
 
-My work revolves around three areas:
+*I build, learn and solve with technology.*
 
-<table>
-<tr>
-<td width="33%" align="center">
+Python · Django · MySQL · Laravel · PHP · AI
 
-### ⚙️
+Open to remote roles · UTC+03:00, full overlap with Nairobi hours
 
-**BACKEND ENGINEERING**
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-portfolio--one--livid--96.vercel.app-black?style=for-the-badge)](https://portfolio-one-livid-96.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bimels-habtamu-8873073b)
+[![Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/bime2127)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/bimuman21)
+[![Email](https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail)](mailto:bimelshabtamu152@gmail.com)
 
-APIs, business logic, authentication, and system architecture.
+</div>
 
-</td>
-<td width="33%" align="center">
+---
 
-### 🗄️
+## 👋 Hey, I'm Bimels
 
-**DATA ENGINEERING**
+I'm a Web developer passionate about building things that solve real problems. I focus on writing clean, reliable backend systems and contributing to the open source community.
 
-Database design, relationships, data integrity, and persistence.
+- 🔭 Currently working on [DocuVault](https://github.com/BimelsHabtamu/DocuVault) — an internship project
+- 🌱 Currently learning Python on DataCamp, then moving into AI Fundamentals
+- 💬 Ask me about Python, Django, Laravel, PHP
+- ⚡️ Fun fact: In the real world I enjoy fun TikTok videos, but in the code world my version of fun is watching a project actually work end to end
 
-</td>
-<td width="33%" align="center">
+---
 
-### 🧠
+## 🧠 How I Think About Building Software
 
-**AI INTEGRATION**
+I don't just build software that works. I try to understand why it works, what happens when it doesn't and how it can become better.
 
-Generative AI, intelligent workflows, and practical applications.
+| Principle | How I approach it |
+|---|---|
+| Build for real problems | Start with the problem and user need, not the technology. |
+| Keep things simple | Prefer clear, maintainable solutions over unnecessary complexity. |
+| Design for failure | Validate inputs, handle errors, and make failures predictable. |
+| Protect the data | Treat data integrity, authentication, authorization, and security as core requirements. |
+| APIs are contracts | Build predictable APIs with clear validation, consistent responses, and meaningful errors. |
+| Think beyond the request | Consider performance, scalability, edge cases, and what happens under real usage. |
+| Make systems observable | Logs and useful error information should make debugging easier, not harder. |
+| Learn, then improve | I don't need to know everything before I start. I build, learn from problems, and improve the system. |
 
-</td>
-</tr>
+---
+
+## 🛠 Tech Stack
+[12/12/2026 11:12 AM] Got me: <table>
+  <tr>
+    <td align="center" width="130"><b>Languages</b></td>
+    <td align="left">
+      <a href="https://www.python.org/doc/" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://www.typescriptlang.org/docs/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://learn.microsoft.com/en-us/cpp/c-language/" title="C"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" /></a>
+    </td>
+  </tr>
+  <tr><td colspan="2">&nbsp;</td></tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td align="left">
+      <a href="https://docs.djangoproject.com/" title="Django"><img src="https://skillicons.dev/icons?i=django&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://nodejs.org/en/docs" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://expressjs.com/" title="Express"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://laravel.com/docs" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://www.php.net/manual/en/" title="PHP"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" /></a>
+    </td>
+  </tr>
+  <tr><td colspan="2">&nbsp;</td></tr>
+  <tr>
+    <td align="center"><b>Data</b></td>
+    <td align="left">
+      <a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://dev.mysql.com/doc/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://redis.io/docs/" title="Redis"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://www.mongodb.com/docs/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://supabase.com/docs" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" /></a>
+    </td>
+  </tr>
+  <tr><td colspan="2">&nbsp;</td></tr>
+  <tr>
+    <td align="center"><b>AI &amp; ML</b></td>
+    <td align="left">
+      <a href="https://www.tensorflow.org/learn" title="TensorFlow"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://pytorch.org/docs/stable/index.html" title="PyTorch"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://docs.opencv.org/" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://platform.openai.com/docs" title="OpenAI"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="48" /></a>
+    </td>
+  </tr>
+  <tr><td colspan="2">&nbsp;</td></tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td align="left">
+      <a href="https://react.dev/learn" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://nextjs.org/docs" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" /></a>&nbsp;
+[12/12/2026 11:12 AM] Got me: <a href="https://tailwindcss.com/docs" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://vitejs.dev/guide/" title="Vite"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://vuejs.org/guide/introduction" title="Vue.js"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://www.figma.com/resources/learn-design/" title="Figma"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" /></a>
+    </td>
+  </tr>
+  <tr><td colspan="2">&nbsp;</td></tr>
+  <tr>
+    <td align="center"><b>Infra &amp; Tools</b></td>
+    <td align="left">
+      <a href="https://docs.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://docs.aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://nginx.org/en/docs/" title="Nginx"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://git-scm.com/doc" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" /></a>&nbsp;
+      <a href="https://docs.github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" /></a>
+    </td>
+  </tr>
 </table>
 
-> I don't measure progress by how much code I write. I measure it by how well I understand and solve the problem.
+---
+
+## 🚀 Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Project 1](https://github.com/BimelsHabtamu/project1) | Short description of what it does | Python · Django |
+| [Project 2](https://github.com/BimelsHabtamu/project2) | Short description of what it does | React · Node.js |
+| [Project 3](https://github.com/BimelsHabtamu/project3) | Short description of what it does | FastAPI · PostgreSQL |
 
 ---
 
-## 02 / ENGINEERING TOOLKIT
-
-### Backend & API Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,django,php,laravel,nodejs,express&theme=dark" />
-</p>
-
-### Database Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis&theme=dark" />
-</p>
-
-### Frontend & Application Integration
-
-<p>
-<img src="https://skillicons.dev/icons?i=vue,react,js,ts,tailwind,vite&theme=dark" />
-</p>
-
-### AI & Developer Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,figma&theme=dark" />
-</p>
-
-**Additional experience:** Django REST Framework · Laravel Sanctum · JWT · Google Gemini API · Pinia · REST API Design.
-
----
-
-## 03 / SELECTED ENGINEERING WORK
-
-Projects are where technical knowledge becomes practical engineering.
-
-### ◈ YEGof — Hotel Management System
-
-**Full-stack business management platform**
-
-A hotel management solution designed to organize hospitality operations through an integrated digital platform.
-
-**Engineering scope**
-- Room reservation and availability management.
-- Guest and staff management.
-- Billing, invoices, and financial workflows.
-- Role-based access control.
-- API-driven application architecture.
-
-`Laravel` `Vue 3` `TypeScript` `MySQL` `Pinia` `Tailwind CSS`
-
----
-
-### ◈ YIA — AI-Powered Education Prototype
-
-**Intelligent learning application**
-
-An AI-powered education prototype focused on generating educational content and supporting structured verification workflows.
-
-**Engineering scope**
-- Generative AI integration.
-- Learning content generation.
-- Inspector-based verification workflow.
-- JWT authentication.
-- API validation and request throttling.
-
-`Python` `Django` `DRF` `Gemini API` `JWT` `SQLite`
-
----
-
-### ◈ DocuVault — Document Management
-
-**Full-stack document management application**
-
-An internship project focused on practical document management and full-stack application development.
-
-[VIEW SOURCE CODE →](https://github.com/BimelsHabtamu/DocuVault)
-
----
-
-## 04 / HOW I ENGINEER
-
-I care about the quality behind the interface.
-
-| Engineering Area | My Standard |
-|---|---|
-| Architecture | Clear separation of responsibilities |
-| API Design | Consistent contracts and predictable responses |
-| Security | Authentication, authorization, and validation |
-| Database | Relationships, constraints, and data integrity |
-| Reliability | Meaningful errors and controlled failure handling |
-| Maintainability | Readable, modular, and reusable code |
-| Quality | Testing, debugging, and continuous refinement |
-
----
-
-## 05 / GITHUB ACTIVITY
+## 📈 GitHub Stats
 
 <div align="center">
 
-<a href="https://github.com/BimelsHabtamu">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BimelsHabtamu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" />
-</a>
+[![GitHub Stats](https://ghstats.dev/api/card?username=BimelsHabtamu&theme=tokyonight)](https://github.com/BimelsHabtamu)
+[![Top Languages](https://ghstats.dev/api/langs?username=BimelsHabtamu&theme=tokyonight&layout=bar)](https://github.com/BimelsHabtamu)
 
-<a href="https://github.com/BimelsHabtamu">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BimelsHabtamu&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
-</a>
+[![GitHub Streak](https://streak-stats.demolab.com?user=BimelsHabtamu&theme=tokyonight&hide_border=true)](https://github.com/BimelsHabtamu)
 
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=BimelsHabtamu&hide_border=true&background=0D1117&stroke=1F2937&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=BimelsHabtamu&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" />
+[![Profile Views](https://komarev.com/ghpvc/?username=BimelsHabtamu&color=00d9ff&style=flat-square&label=Profile+Views)](https://github.com/BimelsHabtamu)
 
 </div>
 
 ---
 
-## 06 / BEYOND THE CODE
-
-I believe strong developers never stop learning.
-
-I enjoy exploring new technologies, understanding engineering decisions, collaborating with other developers, and turning ideas into useful software.
-
-**Currently focused on:**
-- Deepening my Python and Django knowledge.
-- Improving backend architecture and API engineering.
-- Building practical AI-powered applications.
-- Strengthening testing, security, and deployment skills.
-
----
-
-## 07 / LET'S BUILD THE FUTURE
-
-I'm open to meaningful collaborations, internship opportunities, open-source contributions, and conversations with people who enjoy building technology.
+## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://portfolio-one-livid-96.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
+I'm always open to interesting conversations, collaborations, and opportunities.
 
-<a href="https://www.linkedin.com/in/bimels-habtamu-8873073b">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-portfolio--one--livid--96.vercel.app-black?style=for-the-badge)](https://portfolio-one-livid-96.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bimels-habtamu-8873073b)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/bime2127)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/bimuman21)
+[![Email](https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail)](mailto:bimelshabtamu152@gmail.com)
 
-<a href="mailto:bimelshabtamu152@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Start_A_Conversation-EA4335?style=for-the-badge&logo=gmail" />
-</a>
+</div>
 
-<br/><br/>
+---
 
-**BUILD WITH PURPOSE. ENGINEER WITH PRECISION.**
+<div align="center">
 
-*Every great system begins with a problem worth solving.*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:0B1220&height=120&section=footer" width="100%" />
+*Bimels Habtamu · Always Online 🟢 · Always Building 🚀*
 
 </div>
