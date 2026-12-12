@@ -1,169 +1,243 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:102A43,100:00D9FF&height=180&section=header&text=Bimels%20Habtamu&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%7C%20API%20Engineering%20%7C%20AI%20Systems&descAlignY=60&descSize=15" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" />
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=45&lines=Building+Reliable+Backend+Systems;Designing+Scalable+REST+APIs;Turning+Ideas+Into+Working+Software;Learning+Today.+Engineering+Tomorrow." alt="Typing introduction" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=600&height=35&lines=HELLO%2C+WORLD+%F0%9F%91%8B;WELCOME+TO+MY+ENGINEERING+SPACE;THINK.+BUILD.+IMPROVE." alt="Welcome" />
+
+# BIMELS HABTAMU
+
+### Backend Developer | API Engineer | AI Systems Builder
+
+**I engineer the logic behind meaningful digital experiences.**
+
+<p>
+Building reliable backend systems, designing thoughtful APIs, and exploring the intersection of software engineering and artificial intelligence.
+</p>
 
 <br/>
 
-<a href="https://portfolio-one-livid-96.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
-<a href="https://www.linkedin.com/in/bimels-habtamu-8873073b"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="mailto:bimelshabtamu152@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/BimelsHabtamu"><img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github" /></a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm **Bimels Habtamu**, an Information Technology student at Wollo University, Ethiopia, with a strong interest in backend engineering and building practical software solutions.
-
-I focus on designing and developing backend systems, building RESTful APIs, managing databases, implementing authentication and authorization, and exploring AI integration.
-
-I enjoy understanding how systems work behind the scenes — from database architecture and business logic to API security, error handling, and application reliability.
-
-My goal is to become a skilled software engineer who builds maintainable, secure, and meaningful technology.
-
-- 🔭 **Building:** Full-stack platforms and AI-powered applications.
-- 🌱 **Learning:** Python, Django, backend architecture, and AI fundamentals.
-- ⚙️ **Focus:** Backend Development, REST APIs, Database Design, and System Architecture.
-- 🤝 **Interested in:** Open Source, Software Engineering, and Developer Collaboration.
-- 🌍 **Based in:** Ethiopia (UTC+03:00).
-
----
-
-## 🧰 Technology Stack
-
-### Backend Engineering
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,django,php,laravel,nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis" />
-</p>
-
-### Frontend & API Integration
-
-<p>
-<img src="https://skillicons.dev/icons?i=vue,react,js,ts,tailwind,vite" />
-</p>
-
-### AI & Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,figma" />
-</p>
-
-**Additional technologies:** Django REST Framework, Laravel Sanctum, JWT Authentication, Google Gemini API, Pinia, and REST API Design.
-
----
-
-## 🚀 Featured Projects
-
-### 01. Yegof Hotel Management System
-
-**A Full-Stack Hotel Management Platform**
-
-Developing a hotel management solution designed to streamline hotel operations and improve guest experiences.
-
-Key areas:
-- Room reservations and availability management.
-- Guest and staff management.
-- Billing, invoices, and financial reporting.
-- Role-based access control.
-- API-driven frontend architecture.
-
-**Stack:** Laravel · Vue 3 · TypeScript · MySQL · Pinia · Tailwind CSS
-
----
-
-### 02. YIA – AI Education Prototype
-
-**AI-Powered Educational Application**
-
-Building an educational prototype that uses generative AI to support learning content generation and verification workflows.
-
-Key areas:
-- AI-powered content generation.
-- Content verification workflows.
-- JWT-based authentication.
-- Role-based inspector access.
-- API validation and request throttling.
-
-**Stack:** Python · Django · Django REST Framework · Google Gemini API · SQLite
-
----
-
-### 03. DocuVault
-
-**Document Management System**
-
-An internship project focused on developing a practical full-stack document management application.
-
-[Explore Repository →](https://github.com/BimelsHabtamu/DocuVault)
-
----
-
-## 🏗️ Engineering Principles
-
-| Principle | My Approach |
-|---|---|
-| Clean Architecture | Organize code into maintainable, well-defined components. |
-| API Design | Build predictable REST APIs with consistent responses. |
-| Security | Implement authentication, authorization, and input validation. |
-| Database Integrity | Design reliable schemas and protect data consistency. |
-| Error Handling | Handle failures gracefully and provide meaningful errors. |
-| Testing | Verify functionality and prevent regressions. |
-| Scalability | Consider performance and maintainability from the beginning. |
-| Continuous Learning | Build, review, improve, and understand the engineering decisions behind the code. |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/BimelsHabtamu">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BimelsHabtamu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" />
+<a href="https://portfolio-one-livid-96.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-00D9FF?style=for-the-badge&logo=vercel&logoColor=0B1220" />
 </a>
-
-<a href="https://github.com/BimelsHabtamu">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BimelsHabtamu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+<a href="https://www.linkedin.com/in/bimels-habtamu-8873073b">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
 </a>
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=BimelsHabtamu&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, exchanging knowledge, contributing to open-source projects, and collaborating on meaningful software solutions.
-
-<div align="center">
-
-<a href="https://portfolio-one-livid-96.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Work-0D1117?style=for-the-badge" /></a>
-
-<a href="https://www.linkedin.com/in/bimels-habtamu-8873073b"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-
-<a href="mailto:bimelshabtamu152@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail" /></a>
+<a href="mailto:bimelshabtamu152@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT_ME-161B22?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 <br/><br/>
 
-*Build with purpose. Engineer with discipline. Keep learning.*
+<img src="https://komarev.com/ghpvc/?username=BimelsHabtamu&style=flat-square&color=00D9FF&label=PROFILE+VISITORS" />
 
-**Bimels Habtamu** 🚀
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" width="100%" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:0B1220&height=100&section=footer" width="100%" />
+## 01 / THE DEVELOPER
+
+I'm **Bimels Habtamu**, an Information Technology student and backend-focused developer from Ethiopia.
+
+I am interested in the engineering that happens behind applications: how data moves, how APIs communicate, how business logic is structured, and how systems remain secure and maintainable.
+
+I approach development with curiosity, engineering discipline, and a problem-solving mindset.
+
+My work revolves around three areas:
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### ⚙️
+
+**BACKEND ENGINEERING**
+
+APIs, business logic, authentication, and system architecture.
+
+</td>
+<td width="33%" align="center">
+
+### 🗄️
+
+**DATA ENGINEERING**
+
+Database design, relationships, data integrity, and persistence.
+
+</td>
+<td width="33%" align="center">
+
+### 🧠
+
+**AI INTEGRATION**
+
+Generative AI, intelligent workflows, and practical applications.
+
+</td>
+</tr>
+</table>
+
+> I don't measure progress by how much code I write. I measure it by how well I understand and solve the problem.
+
+---
+
+## 02 / ENGINEERING TOOLKIT
+
+### Backend & API Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,django,php,laravel,nodejs,express&theme=dark" />
+</p>
+
+### Database Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis&theme=dark" />
+</p>
+
+### Frontend & Application Integration
+
+<p>
+<img src="https://skillicons.dev/icons?i=vue,react,js,ts,tailwind,vite&theme=dark" />
+</p>
+
+### AI & Developer Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,figma&theme=dark" />
+</p>
+
+**Additional experience:** Django REST Framework · Laravel Sanctum · JWT · Google Gemini API · Pinia · REST API Design.
+
+---
+
+## 03 / SELECTED ENGINEERING WORK
+
+Projects are where technical knowledge becomes practical engineering.
+
+### ◈ YEGof — Hotel Management System
+
+**Full-stack business management platform**
+
+A hotel management solution designed to organize hospitality operations through an integrated digital platform.
+
+**Engineering scope**
+- Room reservation and availability management.
+- Guest and staff management.
+- Billing, invoices, and financial workflows.
+- Role-based access control.
+- API-driven application architecture.
+
+`Laravel` `Vue 3` `TypeScript` `MySQL` `Pinia` `Tailwind CSS`
+
+---
+
+### ◈ YIA — AI-Powered Education Prototype
+
+**Intelligent learning application**
+
+An AI-powered education prototype focused on generating educational content and supporting structured verification workflows.
+
+**Engineering scope**
+- Generative AI integration.
+- Learning content generation.
+- Inspector-based verification workflow.
+- JWT authentication.
+- API validation and request throttling.
+
+`Python` `Django` `DRF` `Gemini API` `JWT` `SQLite`
+
+---
+
+### ◈ DocuVault — Document Management
+
+**Full-stack document management application**
+
+An internship project focused on practical document management and full-stack application development.
+
+[VIEW SOURCE CODE →](https://github.com/BimelsHabtamu/DocuVault)
+
+---
+
+## 04 / HOW I ENGINEER
+
+I care about the quality behind the interface.
+
+| Engineering Area | My Standard |
+|---|---|
+| Architecture | Clear separation of responsibilities |
+| API Design | Consistent contracts and predictable responses |
+| Security | Authentication, authorization, and validation |
+| Database | Relationships, constraints, and data integrity |
+| Reliability | Meaningful errors and controlled failure handling |
+| Maintainability | Readable, modular, and reusable code |
+| Quality | Testing, debugging, and continuous refinement |
+
+---
+
+## 05 / GITHUB ACTIVITY
+
+<div align="center">
+
+<a href="https://github.com/BimelsHabtamu">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BimelsHabtamu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" />
+</a>
+
+<a href="https://github.com/BimelsHabtamu">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BimelsHabtamu&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
+</a>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=BimelsHabtamu&hide_border=true&background=0D1117&stroke=1F2937&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=BimelsHabtamu&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## 06 / BEYOND THE CODE
+
+I believe strong developers never stop learning.
+
+I enjoy exploring new technologies, understanding engineering decisions, collaborating with other developers, and turning ideas into useful software.
+
+**Currently focused on:**
+- Deepening my Python and Django knowledge.
+- Improving backend architecture and API engineering.
+- Building practical AI-powered applications.
+- Strengthening testing, security, and deployment skills.
+
+---
+
+## 07 / LET'S BUILD THE FUTURE
+
+I'm open to meaningful collaborations, internship opportunities, open-source contributions, and conversations with people who enjoy building technology.
+
+<div align="center">
+
+<a href="https://portfolio-one-livid-96.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+
+<a href="https://www.linkedin.com/in/bimels-habtamu-8873073b">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:bimelshabtamu152@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Start_A_Conversation-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<br/><br/>
+
+**BUILD WITH PURPOSE. ENGINEER WITH PRECISION.**
+
+*Every great system begins with a problem worth solving.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:0B1220&height=120&section=footer" width="100%" />
+
+</div>
